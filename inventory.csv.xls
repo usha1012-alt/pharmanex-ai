@@ -1,0 +1,10 @@
+Facility,Medicine,Batch_Number,Stock,Daily_Consumption,Demand_Variation_Pct,Days_To_Expiry,Reorder_Level,Safety_Stock,Lead_Time_Days,Distance_KM,Record_Type
+Facility A,Medicine X,BATCH-MX-A01,5,1.25,15,120,15,10,7,6,Simulated Demo
+Facility B,Medicine X,BATCH-MX-B01,100,2.0,10,30,25,20,7,14,Simulated Demo
+Facility C,Medicine X,BATCH-MX-C01,20,1.5,12,95,18,12,5,22,Simulated Demo
+Facility A,Medicine Y,BATCH-MY-A01,80,2.0,10,28,22,16,5,6,Simulated Demo
+Facility B,Medicine Y,BATCH-MY-B01,10,2.5,15,150,20,15,6,14,Simulated Demo
+Facility C,Medicine Y,BATCH-MY-C01,15,1.5,10,90,16,10,5,22,Simulated Demo
+Facility A,Medicine Z,BATCH-MZ-A01,20,1.8,10,110,18,12,6,6,Simulated Demo
+Facility B,Medicine Z,BATCH-MZ-B01,15,3.0,20,14,24,18,7,14,Simulated Demo
+Facility C,Medicine Z,BATCH-MZ-C01,120,2.0,10,40,25,20,6,22,Simulated Demo
